@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/martinblech/xmltodict/compare/v1.0.6...v1.1.0) (2026-12-07)
+
+
+### Features
+
+* require Python 3.11 or newer ([#453](https://github.com/martinblech/xmltodict/issues/453)) ([4e0df71](https://github.com/martinblech/xmltodict/commit/4e0df714ccab4b821c3133b395f095bf37fa7cfc))
+
 ## [1.0.6](https://github.com/martinblech/xmltodict/compare/v1.0.5...v1.0.6) (2026-12-04)
 
 1.0.6 is the last planned release supporting Python 3.9 and 3.10. The planned minimum for 1.1.0 is Python 3.11. [Python support plan](https://github.com/martinblech/xmltodict/issues/443)
